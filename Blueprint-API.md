@@ -1,5 +1,20 @@
 # API Reference
 
+- [API Reference](#api-reference)
+  * [Async Actions](#async-actions)
+  * [Classes](#classes)
+  * [Enums](#enums)
+    + [EGJAchievedTrophies](#egjachievedtrophies)
+    + [EGJSessionStatus](#egjsessionstatus)
+    + [EGJDataStore](#egjdatastore)
+    + [EGJDataOperation](#egjdataoperation)
+    + [EGJScoreFilter](#egjscorefilter)
+    + [EGJUserType](#egjusertype)
+  * [Structs](#structs)
+    + [FUserInfo](#fuserinfo)
+    + [FTrophyInfo](#ftrophyinfo)
+
+
 ## Async Actions
 
 ## Classes
