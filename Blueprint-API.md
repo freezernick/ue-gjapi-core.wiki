@@ -1,0 +1,95 @@
+# API Reference
+
+## Async Actions
+
+## Classes
+
+## Enums
+
+### EGJAchievedTrophies
+
+A filter used to fetch trophies.
+
+|Value|DisplayName|
+|-----|-----------|
+|all|All Trophies|
+|achieved|User Achieved Trophies|
+|unachieved|Unachieved Trophies|
+
+### EGJSessionStatus
+
+Represents the state of a session.
+
+|Value|DisplayName|
+|-----|-----------|
+|active|Active|
+|idle|Idle|
+
+### EGJDataStore
+
+Represents the scope of a data-store action.
+
+|Value|DisplayName|
+|-----|-----------|
+|global|Global|
+|user|User|
+
+### EGJDataOperation
+
+Represents possible operations to perform with stored data
+
+|Value|DisplayName|
+|-----|-----------|
+|add|Add|
+|substract|Substract|
+|multiply|Multiply|
+|divide|Divide|
+|append|Append|
+|prepend|Prepend|
+
+### EGJScoreFilter
+
+A filter used to fetch high-scores.
+
+|Value|DisplayName|
+|-----|-----------|
+|all|All Scores|
+|guest|Scores of a guest|
+|user|Scores of the current user|
+
+### EGJUserType
+
+Represents the type of a user.
+
+Values:
+
+* User
+* Developer
+* Moderator
+* Administrator
+
+## Structs
+
+### FUserInfo
+
+Contains all available information about a user.
+
+|Type|Name|Description|
+|-----|-----|------|
+|int32|UserID|The ID of the user.|
+|EGJUserType|UserType|The type of user. Can be 'User', 'Developer', 'Moderator', or 'Administrator'.|
+|FString|UserName|The user's username.|
+|FString|AvatarURL|The URL of the user's avatar.|
+|FString|SignedUp|How long ago the user signed up.|
+|FString|LastLoggedIn|How long ago the user was last logged in. Will be Online Now if the user is currently online.|
+|FString|Status|Active if the user is still a member of the site. Banned if they've been banned.|
+|FString|DisplayName|The user's display name.|
+|FString|Website|The user's website (or empty string if not specified).|
+|FString|Description|The user's profile markdown description.|
+
+### FTrophyInfo
+
+
+|Type|Name|Description|
+|-----|-----|------|
+|int32|ID|The ID of the trophy.|
