@@ -108,3 +108,9 @@ Contains all available information about a user.
 |Type|Name|Description|
 |-----|-----|------|
 |int32|ID|The ID of the trophy.|
+|FString|Name|The title of the trophy on the site.|
+|FString|Description|The trophy description text.|
+|FString|Difficulty|Bronze, Silver, Gold, or Platinum.|
+|FString|ImageURL|The URL of the trophy's thumbnail image.|
+|bool|bAchieved|Whether the current user has achieved the trophy.|
+|FString|Timestamp|Date/time when the trophy was achieved by the user.|
