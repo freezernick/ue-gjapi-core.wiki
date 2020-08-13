@@ -13,6 +13,9 @@
   * [Structs](#structs)
     + [FUserInfo](#fuserinfo)
     + [FTrophyInfo](#ftrophyinfo)
+    + [FScoreInfo](#fscoreinfo)
+    + [FScoreTableInfo](#fscoretableinfo)
+    + [FServerTime](#fservertime)
 
 
 ## Async Actions
@@ -104,6 +107,7 @@ Contains all available information about a user.
 
 ### FTrophyInfo
 
+Contains all information about a trophy.
 
 |Type|Name|Description|
 |-----|-----|------|
@@ -114,3 +118,44 @@ Contains all available information about a user.
 |FString|ImageURL|The URL of the trophy's thumbnail image.|
 |bool|bAchieved|Whether the current user has achieved the trophy.|
 |FString|Timestamp|Date/time when the trophy was achieved by the user.|
+
+### FScoreInfo
+
+Contains all information about an entry in a scoreboard.
+
+|Type|Name|Description|
+|-----|-----|------|
+|FString|ScoreString|The score srting.|
+|int32|ScoreSort|The score's numerical sort value.|
+|FString|ExtraData|Any extra data associated with the score.|
+|FString|UserName|If this is a user score, this is the display name for the user.|
+|int32|UserID|If this is a user score, this is the user's ID.|
+|FString|Guest|If this is a guest score, this is the guest's submitted name.|
+|FString|Stored|When the score was logged by the user / guest.|
+|int32|ScoredTimestamp|The unix timestamp of when the score was logged.|
+
+### FScoreTableInfo
+
+Contains all information about a scoreboard.
+
+|Type|Name|Description|
+|-----|-----|------|
+|int32|ID|The ID of the scoreboard table.|
+|FString|Name|The developer-defined name of the scoreboard table.|
+|FString|Description|The developer-defined description of the scoreboard table.|
+|bool|Primary|Whether this is the default scoreboard table. Scores are submitted to the primary table by default.|
+
+### FServerTime
+
+Contains Server-Time information.
+
+|Type|Name|Description|
+|-----|-----|------|
+|int32|UnixTimestamp||
+|FString|Timezone||
+|int32|Year||
+|int32|Month||
+|int32|Day||
+|int32|Hour||
+|int32|Minute||
+|int32|Second||
