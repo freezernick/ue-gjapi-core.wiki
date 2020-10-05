@@ -2,7 +2,7 @@
 
 To start using the plugin you have to enter your game's ID and the private key for authentication. Both values can be found in the GameJolt API section of your game's dashboard.
 
-// GameDashboard
+![](images/usage/dashboard.jpg)
 
 To enter the values you have to call the Initialization Node, that's it.
 

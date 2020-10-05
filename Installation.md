@@ -5,3 +5,5 @@ If you have a Blueprint-only project or just doesn't want to compile the plugin 
 You can put the downloaded plugin files either in your project's "Plugins"-directory or the "Plugins"-directory of your engine installation.
 
 # Source
+
+Clone this repository to a GameJoltAPI folder inside your project's "Plugins" folder. Re-generate the project files and compile the plugin =)

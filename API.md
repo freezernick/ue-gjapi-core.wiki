@@ -3,6 +3,7 @@
 - [API Reference](#api-reference)
   * [Async Actions](#async-actions)
   * [Classes](#classes)
+    + [UGameJolt](#ugamejolt)
   * [Enums](#enums)
     + [EGJAchievedTrophies](#egjachievedtrophies)
     + [EGJSessionStatus](#egjsessionstatus)
@@ -21,6 +22,8 @@
 ## Async Actions
 
 ## Classes
+
+### UGameJolt
 
 ## Enums
 
