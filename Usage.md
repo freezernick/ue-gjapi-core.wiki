@@ -23,6 +23,23 @@ You can find a list of all enums, structs and functions defined by the plugin in
 
 ## Initialization & Authentification
 
+Before you call any other node of the plugin you want to call the "Initialize"-node. There you can set your game's ID and private key.
+Optionally you can overwrite the API-version (default is v1_2) used and the address of the API (default is https://api.gamejolt.com/api/game/).   
+![](https://user-images.githubusercontent.com/27819706/98440576-d35d8880-20f9-11eb-8601-1fd1330098db.png)
+
+### Auto-Login
+
+The GameJolt-Client places a file with the user's credentials in the game directory on launch. If you want to utilize this feature, you can call the "Auto Login"-node directly after the initialization node.
+
+![](https://user-images.githubusercontent.com/27819706/98440661-3fd88780-20fa-11eb-9835-d4223ba1a5d4.png)
+
+### Login
+
+If you don't want the user to be logged-in automatically or the user doesn't use the GameJolt-Client, you'll have to use the default username/token-based login.
+
+To do this, you should call the "Login"-node.
+
+![](https://user-images.githubusercontent.com/27819706/98440705-7d3d1500-20fa-11eb-832b-85d8481ff5b5.png)
 
 ## Sessions
 
