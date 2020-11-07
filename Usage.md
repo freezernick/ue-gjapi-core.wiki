@@ -26,6 +26,14 @@ You can find a list of all enums, structs and functions defined by the plugin in
 
 ## Sessions
 
+Basically you want to create a new session using the "Open Session"-node. If it was created successfuly you want to ping it every 30 to 120 seconds using a timer. Call the "Close Session"-node when you want the session to end.
+
+![](https://user-images.githubusercontent.com/27819706/98440456-15d29580-20f9-11eb-9b3a-decdba4a8718.png)
+
+You can check the session status for the current user with the "Check Session"-node.
+
+![](https://user-images.githubusercontent.com/27819706/98440518-71048800-20f9-11eb-82a8-a0e96f56b83c.png)
+
 ## Scoreboards / High-Scores
 
 # Achievements / Trophies
