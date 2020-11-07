@@ -53,6 +53,36 @@ You can check the session status for the current user with the "Check Session"-n
 
 ## Scoreboards / High-Scores
 
-# Achievements / Trophies
+## Achievements / Trophies
+
+To reward a trophy you have to call the "Reward Trophy"-node and use the id of the trophy you want to give to the user.
+
+![](https://user-images.githubusercontent.com/27819706/98440825-57fcd680-20fb-11eb-9093-6e58430bea3a.png)
+
+If you want to remove an already rewarded trophy, call the "Remove Trophy"-node.
+
+![](https://user-images.githubusercontent.com/27819706/98440848-7a8eef80-20fb-11eb-8080-b5f984e9d525.png)
 
 ## Data-Storage
+
+## Advanced
+
+### Getting the Friendlist
+
+To get the friendlist of the active user, you can use the "Get Friendlist"-node. It returns an array of user-ids which you can directly wire into the "Fetch Users by ID"-node (see below).
+
+![](https://user-images.githubusercontent.com/27819706/98440803-25eb7480-20fb-11eb-9060-4834c7305052.png)
+
+### Fetching User Data
+
+If you want to display more information about some users (e.g. friends in the friendlist) you can use the "Fetch Users by ID" or "Fetch User by Name" nodes. They will return [FUserInfo structs](https://github.com/Free2Play-Entertainment/ue-gjapi-core/wiki/API#fuserinfo).
+
+![](https://user-images.githubusercontent.com/27819706/98440755-d7d67100-20fa-11eb-9b8d-161a25c9751c.png)
+
+### Fetching Trophies
+
+If you want to get information about trophies at runtime, you can use the "Fetch Trophies"-node.
+You can either get trophies based on defined ids or get all, achieved, or unachieved trophies.
+It will return an array of [FTrophyInfo structs](https://github.com/Free2Play-Entertainment/ue-gjapi-core/wiki/API#ftrophyinfo).
+
+![](https://user-images.githubusercontent.com/27819706/98440870-998d8180-20fb-11eb-938a-d6d196a9fb93.png)
