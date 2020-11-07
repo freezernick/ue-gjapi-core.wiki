@@ -18,3 +18,16 @@ Extract the archive in a folder inside
 Load your projects and go to the plugin browser. You'll find the plugin in the "GameJolt"-Category. Enable it and restart the editor. You are good to go.
 
 # Usage
+
+You can find a list of all enums, structs and functions defined by the plugin in the [API](https://github.com/Free2Play-Entertainment/ue-gjapi-core/wiki/API) section of the wiki.
+
+## Initialization & Authentification
+
+
+## Sessions
+
+## Scoreboards / High-Scores
+
+# Achievements / Trophies
+
+## Data-Storage
