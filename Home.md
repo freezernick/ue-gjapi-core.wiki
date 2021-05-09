@@ -12,7 +12,7 @@ Load your projects and go to the plugin browser. You'll find the plugin in the "
 If you have a Blueprint-only project or just doesn't want to compile the plugin yourself, you can find binaries for every build either on the [GameJolt Page](https://gamejolt.com/games/gjapi-bp/318270) or here on GitHub in the [Releases section](https://github.com/Free2Play-Entertainment/ue-gjapi-core/releases).
 
 Extract the archive in a folder inside
- - a) your project's plugins folder 
+ - a) ~your project's plugins folder~ See <a href="https://github.com/freezernick/ue-gjapi-core/issues/69">#69</a>
  - b) your engine's plugins folder
 
 Load your projects and go to the plugin browser. You'll find the plugin in the "GameJolt"-Category. Enable it and restart the editor. You are good to go.
