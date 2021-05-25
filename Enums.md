@@ -1,5 +1,3 @@
-# Enums
-
 ## EGJAchievedTrophies
 
 A filter used to fetch trophies.
