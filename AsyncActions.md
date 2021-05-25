@@ -1,5 +1,3 @@
-# Async Actions
-
 ## Users
 
 ### Auto-Login
