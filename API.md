@@ -2,6 +2,15 @@
 
 - [API Reference](#api-reference)
   * [Async Actions](#async-actions)
+   + [Data Store](#datastore)
+   + [Misc](#misc)
+   + [Scores](#scores)
+   + [Sessions](#sessions)
+   + [Trophies](#trophies)
+   + [Users](#users)
+      + [Auto Login](#autologin)
+      + [Fetch Users](#fetchusers)
+      + [Login](#login)
   * [Classes](#classes)
     + [UGameJolt](#ugamejolt)
   * [Enums](#enums)
@@ -10,7 +19,9 @@
     + [EGJDataStore](#egjdatastore)
     + [EGJDataOperation](#egjdataoperation)
     + [EGJScoreFilter](#egjscorefilter)
+    + [EGJTrophyDifficulty](#egjtrophydifficulty)
     + [EGJUserType](#egjusertype)
+    + [EGJErrors](#egjerrors)
   * [Structs](#structs)
     + [FUserInfo](#fuserinfo)
     + [FTrophyInfo](#ftrophyinfo)
@@ -20,6 +31,47 @@
 
 
 ## Async Actions
+
+### Users
+
+#### Auto-Login
+
+Looks for a .gj-credentials created by the GameJolt Client in order to login the user automatically.
+
+TODO: image
+
+##### Inputs
+
+*None*
+
+##### Outputs
+
+|Name|Type|Description|
+|----|----|-----|
+|Error|[EGJErrors](#egjerrors)|Can return:
+- [Default Cases](#remarks)
+- CredentialsInvalid
+
+#### Fetch Users
+
+#### Login
+
+Tries to authentificate a user with the specified credentials.
+
+TODO: image
+
+##### Inputs
+
+*None*
+
+##### Outputs
+
+|Name|Type|Description|
+|----|----|-----|
+|Error|[EGJErrors](#egjerrors)|Can return:
+- [Default Cases](#remarks)
+- CredentialsInvalid
+
 
 ## Classes
 
@@ -82,12 +134,69 @@ A filter used to fetch high-scores.
 
 Represents the type of a user.
 
-Values:
+|Value / DisplayName|
+|-----|
+|User|
+|Developer|
+|Moderator|
+|Administrator|
 
-* User
-* Developer
-* Moderator
-* Administrator
+### EGJTrophyDifficulty
+
+Represents the difficulty of a trophy.
+
+|Value / DisplayName|
+|-----|
+|Bronze|
+|Silver|
+|Gold|
+|Platinum|
+
+### EGJErrors
+
+All errors that could occur at runtime.
+
+*You don't have to check every case (or any) for every node. Each node can only ever return a subset of these cases. Check the corresponing API-Reference.*
+
+|Value|DisplayName|
+|-----|-----------|
+|None| / |
+|UnknownError|An unknown error on the plugin's side has occured.|
+|UnknownError_Server|An unknown error on GameJolt's side has occured.|
+|GameIDUnset| / |
+|GameIDInvalid| / |
+|PrivateKeyUnset| / |
+|ParametersInvalidOrUnset| / |
+|ResponseInvalid|/|
+|RequestFailed|/|
+|CredentialsInvalid|/|
+|RestrictedKey|/|
+|KeyNotFound|/|
+|OperationFailed|/|
+|SignatureInvalid|/|
+|InvalidTrophyID|/|
+|TrophyNotAchieved|/|
+|TrophyAlreadyAchieved|/|
+|GuestsNotAllowed|/|
+|NoSession|/|
+|CredentialsNotFound|/|
+
+
+##### Remarks
+
+**All** nodes *can* return the following cases:
+
+- None (Success)
+- UnknownError
+- UnknownError_Server
+- GameIDUnset
+- GameIDInvalid
+- PrivateKeyUnset
+- ResponseInvalid
+- RequestFailed
+- SignatureInvalid
+
+Additionally each node *can* return *some* other cases. 
 
 ## Structs
 
@@ -154,11 +263,11 @@ Contains Server-Time information.
 
 |Type|Name|Description|
 |-----|-----|------|
-|int32|UnixTimestamp||
-|FString|Timezone||
-|int32|Year||
-|int32|Month||
-|int32|Day||
-|int32|Hour||
-|int32|Minute||
-|int32|Second||
+|int32|UnixTimestamp|/|
+|FString|Timezone|/|
+|int32|Year|/|
+|int32|Month|/|
+|int32|Day|/|
+|int32|Hour|/|
+|int32|Minute|/|
+|int32|Second|/|
