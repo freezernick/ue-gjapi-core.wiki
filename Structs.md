@@ -1,5 +1,3 @@
-# Structs
-
 ## FUserInfo
 
 Contains all available information about a user.
