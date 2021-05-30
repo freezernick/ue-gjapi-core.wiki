@@ -1,5 +1,0 @@
-- API
-  - [Async Actions](AsyncActions)
-  - [Classes](Classes)
-  - [Enums](Enums)
-  - [Structs](Structs)
