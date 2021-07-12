@@ -1,1 +1,1 @@
-The documentation has moved [here](https://github.com/freezernick/ue-gjapi-core/blob/docs/Documentation/index.md).
+The documentation has moved [here](https://github.com/freezernick/ue-gjapi-core/blob/main/Documentation/index.md).
